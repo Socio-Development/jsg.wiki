@@ -1,6 +1,24 @@
+# Booleans
+
+Use `jsg.boolean()` to define boolean type JSON elements.
+
+**TypeScript**
+```ts
+jsg.boolean()
+  .const(false) // An instance validates successfully against this keyword if its value is equal to the value of the keyword.
+```
+
+**JSON**
+```json
+{
+  "type": "boolean",
+  "const": false
+}
+```
+
 # Strings
 
-Jsg allows you to easily define string type JSON elements through `jsg.string()`.
+Use `jsg.string()` to define string type JSON elements.
 
 **TypeScript**
 ```ts
